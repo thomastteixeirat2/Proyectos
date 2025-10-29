@@ -1,0 +1,1 @@
+Este programa pide 20 numeros al usuario y muestra los numeros que estan en posiciones pares.

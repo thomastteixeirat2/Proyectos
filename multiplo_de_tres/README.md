@@ -1,0 +1,1 @@
+Este programa pide un numero al usuario y valida si es multiplo de 3 o no.
